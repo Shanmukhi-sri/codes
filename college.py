@@ -5,7 +5,7 @@ class College():
         self.college_id=college_id
         self.college_name=college_name
         self.college_type=college_type
-        self.course_type=course_type
+        self.course_type=course_type   
         self.city=city
         self.fees=fees
         self.pin_code=pin_code
